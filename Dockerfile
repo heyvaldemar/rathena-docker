@@ -38,7 +38,7 @@ RUN apk add --no-cache git make gcc g++ zlib-dev mariadb-dev linux-headers bash
 # FULL SHA, not an abbreviation: `git fetch --depth 1 origin <ref>` will not resolve
 # a shortened hash — the remote has to be asked for an object it can name exactly.
 # The first build here failed on `2fe6ab3dc4d8` for precisely that reason.
-ARG RATHENA_REF=bdfd77d6fb671a514b8212f4ab763d3fe7df09ac
+ARG RATHENA_REF=e4bde2b65e52099696e8526f3fd5043896b7ab0b
 # PACKETVER must match the client your players use. rAthena's own default is
 # 20211103, which it classifies as PACKETVER_RE — the Sakray branch. 20200401
 # falls under PACKETVER_MAIN and suits a pre-renewal shard; it is what the
