@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- **`python:3.13-alpine` was rebuilt upstream**; the pin moved from `sha256:1e1f6334529d…` to `sha256:758d04216452…`. Same tag and the same toolchain inside (`PYTHON_VERSION=3.13.18`), a rebuilt base: the usual shape of a security fix in a base layer. The deploy job builds the image from it and boots the stack on it before the release.
+
 ### Fixed
 
 - **ShellCheck 0.12.0 no longer fails this repository's CI.** The lint job runs ShellCheck 0.12.0 pinned by digest instead of `:stable`, so a new ShellCheck arrives as a refresh on a branch and not as a red main.
