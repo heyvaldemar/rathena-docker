@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.7.16] - 2026-12-09
+
 ### Security
 
 - **`python:3.13-alpine` was rebuilt upstream**; the pin moved from `sha256:1e1f6334529d…` to `sha256:758d04216452…`. Same tag and the same toolchain inside (`PYTHON_VERSION=3.13.18`), a rebuilt base: the usual shape of a security fix in a base layer. The deploy job builds the image from it and boots the stack on it before the release.
@@ -223,7 +227,8 @@ atabase is
   that boots all four services and smoke-tests them, with the schema loaded
   before the servers start.
 
-[Unreleased]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.15...HEAD
+[Unreleased]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.16...HEAD
+[1.7.16]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.15...v1.7.16
 [1.7.15]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.14...v1.7.15
 [1.7.14]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.13...v1.7.14
 [1.7.13]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.12...v1.7.13
