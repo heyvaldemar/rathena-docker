@@ -7,7 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`python:3.13-alpine` was rebuilt upstream**; the pin moved from `sha256:758d04216452…` to `sha256:8451adc2cf05…`. Same tag and the same toolchain inside (`PYTHON_VERSION=3.13.18`), a rebuilt base: the usual shape of a security fix in a base layer. The deploy job builds the image from it and boots the stack on it before the release.
+- **`mariadb:11.8` was rebuilt upstream**; the pin moved from `sha256:f9c8e1499321…` to `sha256:2b25eed044d8…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.7.16] - 2026-12-09
 

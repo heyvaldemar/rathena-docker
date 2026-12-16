@@ -12,7 +12,7 @@
 # check compares it with what the tag names now, and fleet triage moves it when
 # the tag is repushed with the same Python inside. A new Python patch changes
 # PYTHON_VERSION in the image, and that is left to a person.
-FROM python:3.13-alpine@sha256:758d04216452bb905dc25d2c34792b88c111eb4306b754a4cabb655293fca8a5
+FROM python:3.13-alpine@sha256:8451adc2cf05f2fb0c76ef80e3a9f9b6866b1d20137f6d39e9dc955c41cb7f56
 
 RUN pip install --no-cache-dir "PyMySQL==1.1.1" \
  && adduser -S -u 1001 -s /sbin/nologin webpw
