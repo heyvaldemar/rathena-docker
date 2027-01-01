@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.7.19] - 2027-01-01
+
 ### Changed
 
 - **`rathena/rathena` moved from `63a5602` to `e930ef5`.** 4 upstream commits, none of them touching SQL or a migration, so an existing database needs no upgrade script. The deploy job rebuilt the server from the new commit and booted the stack before this landed.
@@ -242,7 +246,8 @@ atabase is
   that boots all four services and smoke-tests them, with the schema loaded
   before the servers start.
 
-[Unreleased]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.18...HEAD
+[Unreleased]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.19...HEAD
+[1.7.19]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.18...v1.7.19
 [1.7.18]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.17...v1.7.18
 [1.7.17]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.16...v1.7.17
 [1.7.16]: https://github.com/heyvaldemar/rathena-docker/compare/v1.7.15...v1.7.16
